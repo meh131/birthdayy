@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Surprise 🎂</title>
+<style>
+body{
+text-align:center;
+background:#ffdde1;
+font-family:Arial;
+}
+
+button{
+padding:15px 30px;
+font-size:20px;
+background:#ff4081;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#surprise{
+display:none;
+margin-top:20px;
+}
+
+img{
+width:250px;
+border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎁 Tap to Open Your Birthday Surprise 🎁</h1>
+
+<button onclick="showSurprise()">Open Surprise</button>
+
+<div id="surprise">
+
+<h2>Happy Birthday 🎂</h2>
+
+<img src="YOUR_PHOTO_LINK_HERE">
+
+<p>
+Wishing you a day filled with happiness,
+love and amazing memories.
+You deserve the best today and always! 🎉
+</p>
+
+<audio controls autoplay>
+<source src="YOUR_MUSIC_LINK_HERE" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+function showSurprise(){
+document.getElementById("surprise").style.display="block";
+}
+</script>
+
+</body>
+</html>
